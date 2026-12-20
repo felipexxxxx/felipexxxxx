@@ -1,10 +1,24 @@
 ## About Me
 
-I'm a Computer Science undergraduate at Universidade de Fortaleza working across data engineering, data science, and automation, with a background in software development.
+I'm a Computer Science graduate from Universidade de Fortaleza working across data engineering, data science, and automation, with a background in software development.
 
 I use Python and SQL to extract, integrate, and validate data, and Power BI to build dashboards for operational metrics. I've applied statistical and machine learning methods to revenue and sales forecasting. I also build AI agents that invoke language models programmatically, combining OCR and structured response validation for document analysis.
 
 I hold the AWS Certified AI Practitioner and AWS Certified Cloud Practitioner credentials. I'm interested in data engineering, applied machine learning and building complete systems that connect data, software and business needs.
+
+## Project demos
+
+Short videos with Portuguese captions. Select a project to see the animated preview, source code and results.
+
+| Project | What the demo shows | Video |
+| --- | --- | --- |
+| [Goener](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/goener/) | Bank statement reconciliation with Python | [MP4 · 30s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/goener/demo.mp4) |
+| [Road Safety Ceará](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/road/) | Road safety by month and highway segment | [MP4 · 30s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/road/demo.mp4) |
+| [Olist](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/olist/) | Predicting delivery times and testing for feature dependence | [MP4 · 30s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/olist/demo.mp4) |
+| [EuroSAT](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/eurosat/) | Satellite image classification with a multispectral CNN | [MP4 · 30s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/eurosat/demo.mp4) |
+| [HealthSys](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/healthsys/) | Tracking a visit from triage to completion | [MP4 · 45s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/healthsys/demo.mp4) |
+| [AllSet](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/allset/) | Booking and managing local services on mobile | [MP4 · 60s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/allset/demo.mp4) |
+| [ClassUP](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/classup/) | Managing classroom activities and attendance | [MP4 · 30s](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/classup/demo.mp4) |
 
 ## Tech Stack
 
